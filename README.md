@@ -1,0 +1,1 @@
+Limkokwing University API provides programmatic access to academic data, including courses, student information, admissions, and campus resources, enabling integration with apps, portals, and services for streamlined university operations.
